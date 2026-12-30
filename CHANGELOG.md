@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.2](https://github.com/JorisJonkers-dev/jellyseerr/compare/v3.7.1...v3.7.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#24](https://github.com/JorisJonkers-dev/jellyseerr/issues/24)) ([fdc2502](https://github.com/JorisJonkers-dev/jellyseerr/commit/fdc2502c99c41602a24c8af8c466ab57e5ce9276))
+
 ## [3.7.1](https://github.com/JorisJonkers-dev/jellyseerr/compare/v3.7.0...v3.7.1) (2026-11-12)
 
 
